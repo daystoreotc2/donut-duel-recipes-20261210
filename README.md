@@ -22,30 +22,46 @@ Glaze 2: whisk 200g icing sugar + 60ml milk + 1 tsp pandan extract + 1/2 tsp van
 Fail-proof: hold 170–180°C—cooler oil soaks greasy, hotter browns raw centres. Proof fully or donuts sink and drink oil. Glaze warm, not hot, for a glossy cling. Pillowy, fragrant, caramel-deep; eat within 4 hours.
 ```
 
-## Why it wins the duel
+## Why this recipe wins a head-to-head duel
 
-- **A flavour with a name and a story**: klepon — palm sugar, coconut
-  and pandan — is instantly imaginable and unlike the generic
-  chocolate/vanilla entries it will face, while every ingredient is a
-  normal supermarket item.
-- **Softness engineered, not promised**: a tangzhong (50g of the flour
-  cooked with milk to 65°C) is the proven technique for donuts that
-  stay pillowy for hours, and it is stated with exact amounts.
-- **Beginner-proof numbers**: baker's percentages that check out
-  (14g yeast, 16g salt, 120g butter per 1kg flour), times and
-  temperatures for every stage, and a poke test instead of guesswork.
-- **Two glazes, three fail-proof tips**: gula melaka coconut and
-  pandan, plus oil-temperature, proofing and glazing rules that
-  prevent the three classic failures — greasy, sunken, bare.
+Pairwise judging rewards the recipe a reader can already taste, so
+the entry is built around three checks, in the order a judge meets
+them:
 
-## Run
+1. **Delicious to imagine.** Klepon is a flavour with a name and a
+   story — gula melaka, coconut and pandan belong together — and it
+   is unlike the generic chocolate or vanilla pairing a rival entry
+   is likely to field. Every ingredient is still a normal
+   supermarket item, so the exoticism costs the baker nothing.
+2. **Clear for a beginner.** Softness is engineered, not promised:
+   a tangzhong (50g of the flour cooked with milk to 65°C) is the
+   proven technique for donuts that stay pillowy for hours. Each
+   stage carries a time, a temperature and a visible cue — the poke
+   that springs back slowly, the pale ring at the fry line — so
+   doneness never depends on guesswork.
+3. **Accurate measurements.** The baker's percentages check out on
+   the 1kg-flour basis: yeast 1.4%, salt 1.6%, sugar 12%, butter
+   12%, eggs 20%, milk 50% split between tangzhong and dough. That
+   is a rich but workable dough, and every number in the recipe can
+   be re-derived from those ratios.
+
+Two glazes (gula melaka coconut with toasted coconut, and pandan)
+plus three fail-proof rules — oil temperature, full proofing, warm
+glazing — cover the three classic ways home donuts fail: greasy,
+sunken, or bare.
+
+## Run it
 
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-Node stdlib only, no network, deterministic, exit 0; writes `entry.txt`
-into the output directory and prints the recipe.
+Node standard library only, no network, deterministic, exit 0. The
+program writes `entry.txt` into the output directory and prints the
+same 998 characters to stdout, so the run log and the entered file
+can be compared at a glance. `main.ts` stores the recipe one line
+per string and refuses to emit anything over the 1,000-character
+cap, which keeps the entered text honest if the recipe is edited.
 
 ---
 
